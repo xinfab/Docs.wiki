@@ -70,3 +70,5 @@ Lucio wants Xinfab staff to feel ownership over the space. Once the farm-fablab 
 * the Chinese government loves fablabs. They might sponsor us. 
   * Jing An contacts, government funding? Need someone who speaks Chinese.
   * Sean to research on Jing An government namecards so we can set up a meeting with them ASAP
+* Lucio wants Xinfab staff to feel ownership over the space
+  * Once the farm-fablab in Portugal is built, Lucio would like to build a relationship between the farm-fablab and Xinfab.
