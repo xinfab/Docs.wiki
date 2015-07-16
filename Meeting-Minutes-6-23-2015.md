@@ -4,6 +4,10 @@ Attendees: Lemon, Sean, Brenda, Mark, Danny, Linnah, Lucio, Eva
 *Lucio:*
 * discuss payment with Lemon (become paid staff)
 
+*Eva:*
+* send website requirements to Danny and Berenda
+* schedule staff workshops (Lucio is leaving JULY 6th!!!!)
+
 Commitments:
 Paid Staff, Volunteers, Interns, Residents
 
@@ -103,6 +107,7 @@ July 6h – Lucio is leaving for a month.
 * 6 month membership
   * pay 180 RMB/month but get 7th month free 
 * Members pay 200 RMB/workshop instead of 250 RMB
+* Members cannot use their membership and credits to make things for friends/acquaintances
 
 ### Machine Prices
 *3D printer:*
@@ -130,7 +135,7 @@ Hours;
 Sean knows everything but CNC.
 Mark needs practice on CNC.
 
-Eva: schedule staff workshops (Lucio is leaving JULY 6th!!!!)
+
 
 Lucio is able to veto any decision (as our only stakeholder).
 Xinchejian:
@@ -142,15 +147,28 @@ Something for Linnah & Sean?:
 investigate other business models
 
 
-Commitments:
-Lucio: every month will come one, entire week. Full time workshop. 
-Danny: 3 days a week. Long term: no plans to leave (2 years)
-Mark: M – Th, min. 4 hours each time until August 6th
-Linnah: July 13th until August 10th. M – F, 1 – 5PM
-Eva: 2 days a week, 4 hours evening hours. 
-Brenda: Tuesday & Wednesday in the evening. 
-Sean: everyday that the space is open, 1 – 9PM
-Lemon: everyday that the space is open, 1 – 9PM 
+## Staff Commitments
+* Lucio:
+  * one week per month
+  * full time workshop
+* Danny: 
+  * 3 days a week
+  * Long term: no plans to leave (~2 years)
+* Mark:
+  * M – Th, min. 4 hours each time
+  * Long term: will leave China August 6th
+* Linnah: 
+  * M – F, 1 – 5PM
+  * Long term: July 13th - August 10th.
+* Eva: 
+  * 2 days a week, 4 hours evening hours
+  * Long term: at least another year (until September 2016)
+* Berenda: 
+  * Tuesday & Wednesday in the evening
+* Sean: 
+  * everyday the space is open, 1 – 9PM
+* Lemon: 
+  * everyday that the space is open, 1 – 9PM 
 
 Card Owners:
 Mark
@@ -169,7 +187,6 @@ Residents get 180 RMB monthly allowance
 Staff meetings:
 6:30 – 7:30 PM every Tuesday
 
-***Cannot use your membership and allowance to make things for friends/acquaintances***
 
 Exclusive Residency program 
 terms (allowance) are case-by-case
