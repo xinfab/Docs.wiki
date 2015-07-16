@@ -8,16 +8,8 @@ Attendees: Lemon, Sean, Brenda, Mark, Danny, Linnah, Lucio, Eva
 * send website requirements to Danny and Berenda
 * schedule staff workshops (Lucio is leaving JULY 6th!!!!)
 
-Commitments:
-Paid Staff, Volunteers, Interns, Residents
+*Unassigned:*
 
-Question of payment:
-Volunteers who are members who contribute a lot to the space – should they get paid somehow or get a discount?
-
-Resident program:
-WNK(?): residency served as model for Xinfab's resident program
-resident rules: 20% time or 1 day a week (flexible) in exchange for....?
-Need: contract or trust system?
 
 Customer Handling:
 Want to minimize bureacracy but need some rules.
@@ -35,24 +27,26 @@ All staff (paid and unpaid) should be a maker.
 -> 11K minimum expenses a month. 
 
 ## Making Money
-*How we currently make money:*
+**How we currently make money:**
 * memberships
 * usage of machines
 * service (mainly 3D printing)
 
+**How we *could* start making money:**
+* offer XinFab as a space for freelancing makers
+  * XinFab would also help market their services (ex:workshoops)
+    * XinFab takes a commission on their profit
+
 *Q:* When Lucio does a service, is it for the company or XinFab?
 It's for the company. Lucio puts a percentage of this service fee into Xinfab because he directly benefits from being a member and using the space/material/machines to do his service. 
 
-Possible business model:
-offer Xinfab as a space for freelancing makers? Xinfab would also help market his services (ex: workshops). Xinfab takes a commission on their profit. 
-
-Must make it clear: Lucio is not using Xinfab to fund his own interests
-
-Xinfab should not be a manufacturing company that builds products for other people. It's not a prototype house. We don't want Xinfab to move away from makers. - Lucio
+Lucio: "I'm not using XinFab to fund my own interests."
 
 Lucio is willing to pay for the space until the end of 2015. 
 
-Need to invest money in marketing people and finance people. Don't be worried about our non-profit reputation. - Mark
+Xinfab should not be a manufacturing company that builds products for other people. It's not a prototype house. We don't want Xinfab to move away from makers. - Lucio
+
+Mark: "We need to invest money in marketing people and finance people. We shouldn't be worried about our non-profit reputation.
 
 Needs:
 can someone reach out to Xinchejian, ask them about sponsorships?
@@ -135,8 +129,6 @@ Hours;
 Sean knows everything but CNC.
 Mark needs practice on CNC.
 
-
-
 Lucio is able to veto any decision (as our only stakeholder).
 Xinchejian:
 rules are implemented by the next staff meeting (weekly)
@@ -147,7 +139,16 @@ Something for Linnah & Sean?:
 investigate other business models
 
 
-## Staff Commitments
+## XinFab Staff
+### Card Owners
+* Mark
+* Laura
+* Danny
+* Lemon
+* Sean
+* Lucio
+
+### Staff Commitments
 * Lucio:
   * one week per month
   * full time workshop
@@ -170,23 +171,23 @@ investigate other business models
 * Lemon: 
   * everyday that the space is open, 1 – 9PM 
 
-Card Owners:
-Mark
-Laura
-Danny
-Lemon
-Sean
-Lucio
-
-Volunteer:
-Volunteer applies for coverage, decision made at staff meetings
-Interns get 180 RMB monthly allowance
-Staff get 180 RMB monthly allowance
-Residents get 180 RMB monthly allowance
+### Staff Benefits
+* Interns get 180 RMB monthly allowance
+* Staff get 180 RMB monthly allowance
+* Residents get 180 RMB monthly allowance
+* Volunteers can apply for monthly allowance
+  * decision made at staff meetings
 
 Staff meetings:
 6:30 – 7:30 PM every Tuesday
 
+Commitments:
+Paid Staff, Volunteers, Interns, Residents
+
+Resident program:
+WNK(?): residency served as model for Xinfab's resident program
+resident rules: 20% time or 1 day a week (flexible) in exchange for....?
+Need: contract or trust system?
 
 Exclusive Residency program 
 terms (allowance) are case-by-case
