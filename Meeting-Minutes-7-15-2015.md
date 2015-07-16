@@ -2,7 +2,9 @@
 *Lucio:*
 * send information on sponsorship
 * send email thread with the neighboring company's proposal 
-* write safety waiver for safety workshops
+* write safety waiver for safety workshops (sent)
+* Lucio to send us info on sponsorship
+* Lucio to send everyone the email thread with their proposal 
 
 *Lio:*
 * ask Amanda about Jing An government contact
@@ -23,10 +25,8 @@
 
 ## Cooperation with Xinchejian
 * they have a contact with the Chinese government
-* Lucio to send us info on sponsorship
 * we could get $$
 * need someone to manage political person's visits (Xinchejian didn't have anyone)
-  * Lio to ask Amanda about the government contact 
 
 ### Installing the intercom
 * Sean to help Lio install? 
@@ -34,21 +34,21 @@
 ## The 8 kids
 * Friday morning 10 – 2
 * Rock will have a key to the space
-* 4,000 RMB worth of credit for machine use
+* Rock will prepare by himself the content to be teached
+* they get 4,000 RMB worth of credit for machine use a sponsor logo and a key
 * they will pay 5,000 RMB
 
-## Neighborcompany
-* 900RMB for three seats in the space and 180 hours/month of usage of Lucio's office
-* they want to renovate all the furniture?
+## Neighborcompany (They proposed the bellow terms not accepeted):
+*900RMB for three seats in the space and 180 hours/month of usage of Lucio's office
+they want to renovate all the furniture?
 * standard fablab pricing practice: 5x price for companies (regular members vs. companies)
-* Lucio to send everyone the email thread with their proposal 
 
 ## Lemon's hostel
 * will take a smaller 3D printer to hostel several nights a week to spread the word about 3D printing
 * long term goal: create partnership with the hostel for profitable “experience maker culture in Shanghai” tourism business 
 * just a trial – Lucio 
 * need to set a limit for using the machine
-  * Lemon proposed free printing for 3 people. Lucio says it cannot be free. Maybe we offer free credits? 
+  * Lemon proposed free printing for 3 people. Lucio says it cannot be unlimited. We could offer free credits? 
 
 ## Remaining tasks for website?
 * Mark needs to finish writing about the equipment
