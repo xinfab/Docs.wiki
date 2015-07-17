@@ -3,7 +3,7 @@
 ## Resources
 
 * [Introduction](http://xinfab.com/)
-* [Waiver](/xinfab/Docs/wiki/waiver)
-* [Minutes](/xinfab/Docs/wiki/Minutes-Folder)
+* [Waiver](https://github.com/xinfab/Docs/blob/master/Waiver/waiver.md)
+* [Minutes](/xinfab/Docs/wiki/Minutes)
 
 ***
