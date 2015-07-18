@@ -25,7 +25,10 @@ Observers: xxxx, xxxx
 *Mark:* @ScullyM
 - [ ] ............
 
-*Lemon & Sean:*
+*Lemon
+- [ ] ............
+
+*Sean:*
 - [ ] .......
 
 *Linnah:*
@@ -34,8 +37,11 @@ Observers: xxxx, xxxx
 *Lio:* @lionello
 - [ ] ...............
 
-*Eva & Simona:* @evawxiao
+*Eva* @evawxiao
 - [x] .....
+
+*Simona*
+- [ ] ............
 
 *Danny:* @Dannykuo
 - [ ] ....
