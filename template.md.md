@@ -11,35 +11,35 @@ Absents but expected: xxxx
 Observers: xxxx, xxxx
 </pre>
 
-## Props
+### Props
 
 * .....
 * .........
 ** Staff applause for all of the above
 
 
-##STAFF ISSUES
+###STAFF ISSUES
 
-###Finances
+####Finances
 
 * Financial status: (link to the document at our wiki)
 
 
-###Topic 2
+####Topic 2
 
 * wecome new members 
 
-###Topic 3
+####Topic 3
 
 * updates .....
 
-##This week events
+###This week events
 
 * xxxxxxxxxxxx
 
-## Future Events
+### Future Events
 
-###xxxxx Workshops
+####xxxxx Workshops
 
 * Given by: xxxxx
 * Date and time: 
