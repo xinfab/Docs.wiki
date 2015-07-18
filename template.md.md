@@ -15,7 +15,7 @@ Observers: xxxx, xxxx
 
 * .....
 * .........
-** Staff applause for all of the above
+* Staff applause for all of the above
 
 
 ###STAFF ISSUES
