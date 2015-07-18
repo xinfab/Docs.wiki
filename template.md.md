@@ -18,16 +18,22 @@ Observers: xxxx, xxxx
 - [x] xxxxx
 - [x] xxxxxx
 - [x] xxxx
+
 *Berenda:*
 - [ ] ......
+
 *Mark:* @ScullyM
 - [ ] ............
+
 *Lemon & Sean:*
 - [ ] .......
+
 *Linnah:*
 - [ ] ......
+
 *Lio:* @lionello
 - [ ] ...............
+
 *Eva & Simona:* @evawxiao
 - [x] .....
 
