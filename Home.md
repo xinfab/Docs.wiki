@@ -6,7 +6,7 @@
 * [Waiver](https://github.com/xinfab/Docs/blob/master/Waiver/waiver.md)
 * [Minutes](/xinfab/Docs/wiki/Minutes)
 * [Machine instructions, cnc, etc...] (Machine_Instructions)
-* [Sponsorship material] (/xinfab/Docs/wiki/Sponsorship)
-* [Logo] (/xinfab/Docs/wiki/Logo)
+* [Sponsorship material] (https://github.com/xinfab/Docs/tree/master/Sponsorship)
+* [Logo] (https://github.com/xinfab/Docs/tree/master/Logo)
 
 ***
