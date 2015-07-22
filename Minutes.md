@@ -1,7 +1,7 @@
 ## Minutes of Meetings
 
-* [Template for Meeting](template.md)
-* [Topics for Next Meeting 2015/7/28](https://github.com/xinfab/Docs/blob/master/Minutes/Topics-for-Next-Meeting-07-28.md)
+* [Template for Meeting](https://github.com/xinfab/Docs/blob/master/Minutes/Template-Minute-of-Meeting.md)
+* [Topics for Next Meeting 2015/7/28](https://github.com/xinfab/Docs/blob/master/Minutes/Topics-for-Next-Meeting-2015-07-28.md)
 * [Meeting Minutes 2015/06/23](https://github.com/xinfab/Docs/blob/master/Minutes/Meeting-Minutes-2015-06-23.md)
 * [Meeting Minutes 2015/06/30](https://github.com/xinfab/Docs/blob/master/Minutes/Meeting-Minutes-2015-06-30.md)
 * [Meeting Minutes 2015/07/07](https://github.com/xinfab/Docs/blob/master/Minutes/Meeting-Minutes-2015-07-07.md)
