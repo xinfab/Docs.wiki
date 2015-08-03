@@ -7,4 +7,6 @@
 * [Meeting Minutes 2015/07/07](https://github.com/xinfab/Docs/blob/master/Minutes/Meeting-Minutes-2015-07-07.md)
 * [Meeting Minutes 2015/07/15](https://github.com/xinfab/Docs/blob/master/Minutes/Meeting-Minutes-2015-07-15.md)
 * [Meeting Minutes 2015/07/21](https://github.com/xinfab/Docs/blob/master/Minutes/Meeting-Minutes-2015-07-21.md)
+* [Meeting Minutes 2015/07/28](https://github.com/xinfab/Docs/blob/master/Minutes/Meeting_Minutes_2015-07-28.md)
+
 
